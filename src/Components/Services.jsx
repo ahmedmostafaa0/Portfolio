@@ -57,7 +57,7 @@ const Services = () => {
             <div
               className={`w-full absolute left-0 transition-all duration-300 
                 flex flex-col gap-y-5 py-4 -z-10
-                ${getPosicationClass(rd)}
+                ${getPositionClass(card)}
                 ${hoveredCardIndex === index && getHoverPositionClass(card)}`}
             >
               {card.hoverPosition.large === "top" && (
